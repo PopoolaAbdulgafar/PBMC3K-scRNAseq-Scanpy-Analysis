@@ -1,0 +1,7 @@
+scanpy
+annda
+gseapy
+pandas
+numpy
+matplotlib
+scipy
